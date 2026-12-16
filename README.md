@@ -6,13 +6,13 @@
 
 | Archive | Contents |
 |---|---|
-| [muse-skills-design-20261122.zip](muse-skills-design-20261122.zip) | Design skills — brand, UI/UX, animation, mobile apps |
-| [muse-skills-coding-engineering-testing-security-20261122.zip](muse-skills-coding-engineering-testing-security-20261122.zip) | Coding, engineering, testing & security skills |
-| [muse-skills-marketing-20261122.zip](muse-skills-marketing-20261122.zip) | Marketing skills — ads, A/B testing, creative |
-| [muse-skills-social-media-and-content-20261122.zip](muse-skills-social-media-and-content-20261122.zip) | Social media & content skills |
-| [muse-skills-agent-autonomy-20261122.zip](muse-skills-agent-autonomy-20261122.zip) | Agent autonomy — architecture, memory, evals, personas |
-| [muse-skills-collection-1.0.0.zip](muse-skills-collection-1.0.0.zip) | Collection info pack (.zip) |
-| [muse-skills-collection-1.0.0.tar.gz](muse-skills-collection-1.0.0.tar.gz) | Collection info pack (.tar.gz) |
+| [muse-skills-design-20261122.zip](https://github.com/mamunsarker1/muse-skills-collection/releases/download/v1.0.0/muse-skills-design-20261122.zip) | Design skills — brand, UI/UX, animation, mobile apps |
+| [muse-skills-coding-engineering-testing-security-20261122.zip](https://github.com/mamunsarker1/muse-skills-collection/releases/download/v1.0.0/muse-skills-coding-engineering-testing-security-20261122.zip) | Coding, engineering, testing & security skills |
+| [muse-skills-marketing-20261122.zip](https://github.com/mamunsarker1/muse-skills-collection/releases/download/v1.0.0/muse-skills-marketing-20261122.zip) | Marketing skills — ads, A/B testing, creative |
+| [muse-skills-social-media-and-content-20261122.zip](https://github.com/mamunsarker1/muse-skills-collection/releases/download/v1.0.0/muse-skills-social-media-and-content-20261122.zip) | Social media & content skills |
+| [muse-skills-agent-autonomy-20261122.zip](https://github.com/mamunsarker1/muse-skills-collection/releases/download/v1.0.0/muse-skills-agent-autonomy-20261122.zip) | Agent autonomy — architecture, memory, evals, personas |
+| [muse-skills-collection-1.0.0.zip](https://github.com/mamunsarker1/muse-skills-collection/releases/download/v1.0.0/muse-skills-collection-1.0.0.zip) | Collection info pack (.zip) |
+| [muse-skills-collection-1.0.0.tar.gz](https://github.com/mamunsarker1/muse-skills-collection/releases/download/v1.0.0/muse-skills-collection-1.0.0.tar.gz) | Collection info pack (.tar.gz) |
 
 ## How to use
 1. Download an archive and unzip it.
