@@ -13,6 +13,7 @@
 | [muse-skills-agent-autonomy-20261122.zip](https://github.com/mamunsarker1/muse-skills-collection/releases/download/v1.0.0/muse-skills-agent-autonomy-20261122.zip) | Agent autonomy — architecture, memory, evals, personas |
 | [muse-skills-collection-1.0.0.zip](https://github.com/mamunsarker1/muse-skills-collection/releases/download/v1.0.0/muse-skills-collection-1.0.0.zip) | Collection info pack (.zip) |
 | [muse-skills-collection-1.0.0.tar.gz](https://github.com/mamunsarker1/muse-skills-collection/releases/download/v1.0.0/muse-skills-collection-1.0.0.tar.gz) | Collection info pack (.tar.gz) |
+| [story-video-maker.zip](https://github.com/mamunsarker1/muse-skills-collection/releases/download/v1.0.0/story-video-maker.zip) | Story video maker |
 
 ## How to use
 1. Download an archive and unzip it.
